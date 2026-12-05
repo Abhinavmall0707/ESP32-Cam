@@ -12,6 +12,8 @@ This project extends the standard ESP32 CameraWebServer example with a redesigne
 
 The dashboard brings camera settings, image adjustments, presets, photo capture, browser-based video recording and device diagnostics together in one place. It also provides live performance information, including FPS, response time and memory usage.
 
+![dashboard_bottom_page](assets/dashboard_bottom_page.png)
+
 ## Hardware
 
 Developed for the **AI Thinker ESP32-CAM with OV2640**.
